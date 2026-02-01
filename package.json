@@ -1,0 +1,13 @@
+{
+    "name": "tugas-os-docker",
+    "version": "1.0.0",
+    "description": "Aplikasi Web Sederhana untuk Tugas OS",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "express": "^4.18.2",
+      "mysql2": "^3.6.0"
+    }
+  }

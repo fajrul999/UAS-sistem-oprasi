@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+
+  web:
+    build: .
+    container_name: web_server_saya
+    ports:
+      - "8080:80" 
+    depends_on:
+      - db
+    networks:
+      - jaringan-tugas
+
+  db:
+    image: mysql:8.0
+    container_name: database_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: tugas_db
+    networks:
+      - jaringan-tugas
+
+networks:
+  jaringan-tugas:
+    driver: bridge
